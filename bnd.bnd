@@ -1,0 +1,7 @@
+Bundle-Name: AddAlumni
+Bundle-SymbolicName: com.addalumni
+Bundle-Version: 1.0.0
+Export-Package: com.addalumni.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"
